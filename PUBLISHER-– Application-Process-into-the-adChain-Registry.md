@@ -1,7 +1,7 @@
 Main Steps
 
-1. Acquire adToken
-2. Stake adToken and Apply into the Registry
+1. Acquiring adToken
+2. Staking adToken and Applying into the Registry
 3. In Application Status
 4. Voting – Commit Status
 5. Voting – Reveal Status
@@ -16,3 +16,4 @@ Once you have purchased adToken, you must move it from the exchange you purchase
 Now that you have the adToken stored in those wallets, you can download the wallets' respective extensions in order for the wallets to automatically connect when in the adChain Registry WebApp. 
 
 ## STEP 2 – Staking adToken and Applying into the adChain Registry
+Now that you have adToken in your wallet, and it is readable by the adChain Registry WebApp, you are ready to stake your adToken and apply into the adChain Registry. The application page only requires two fields (domain URL and Total ADT Staked) to be filled in order to initiate the application. All other fields are for documentation purposes that allows MetaX to assist in any way possible throughout the application process. Once the Domain URL and Total ADT Staked field is completed, your application moves into the "In Application" status in the adChain Registry. Please note, you can only stake an amount of ADT less than the total ADT available in your wallet. 
