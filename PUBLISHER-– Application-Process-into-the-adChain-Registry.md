@@ -8,4 +8,4 @@ Main Steps
 6. In Registry
 7. Rejected Out of Registry
 
-# STEP 1 – Acquiring adToken
+## STEP 1 – Acquiring adToken
