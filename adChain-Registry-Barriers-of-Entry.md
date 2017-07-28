@@ -1,17 +1,9 @@
 After organizing all of the steps needed for a publisher to enter the adChain Registry, I have come across several different factors that I classify as barriers of entry for fluid adoption by the advertising industry. Essentially, I put myself in a publisher's shoes who has never even heard of crypto, but wants to be in the adChain Registry. The barriers of entry that I've found are listed below:
 
-- What is Blockchain?
 - Purchasing and Storing ADT
 - Application Process and Phases
 - Inbound PUB/ADV Interest
-- I'm just confused
-
-## What is Blockchain?
-### PROBLEM
-People in the advertising industry are beginning to hear about blockchain and all of its implementations. Although they understand the hype, they have no idea what it has to do with digital advertising.
-
-### SOLUTION
-An education center is crucial towards eradicating the educational barrier of entry. We must have infographics, videos, walkthroughs, etc. to educate the industry in bite size pieces. This educational center must be user friendly as the user will be in a speculative phase, and must enjoy the educational center in order to move onto fully using the adChain Registry. 
+- I'm Just Confused
 
 ## Purchasing and Storing ADT
 ### PROBLEM
@@ -41,5 +33,16 @@ Although a great answer to integrating blockchain with the digital advertising i
 ### SOLUTION
 As the Publisher goes through the longwinded process of applying into the registry, they must be taken by the hand and guided through the phases. I recommend that a Publisher-facing dashboard be built in order for them to know EXACTLY where they stand in the application process. This Pub dashboard can display all stages in the application process, as well as the meaning of each. In order to implement this, Publishers must have a way to login with a username/password or QR scan. This dashboard can also house their private key information (mentioned above). 
 
-## Inbound PUB/ADV Interest
+## Inbound PUB Interest
 ### PROBLEM
+In the digital advertising industry, the platform sign-up process is tedious but organized. If a publisher wishes to have their content monetized, they sign-up on a DSP's application page. An account manager from the DSP then reaches out to the Publisher in order to organize a contract agreement. The account manager guides the publisher throughout the whole process, and we should do the same. When a publisher is confused in the application process, they will most likely email a general MetaX email where the assistant has no idea exactly where the publisher is in the application process.
+
+### SOLUTION
+Account managers will definitely be needed in order to manage the requests made by the on-boarding publishers. Integrated with Salesforce, the AM will know every point in a Publisher's application process when processing their requests. 
+
+## I'm Just Confused
+### PROBLEM
+People in the advertising industry are beginning to hear about blockchain and all of its implementations. Although they understand the hype, they have no idea what it has to do with digital advertising.
+
+### SOLUTION
+An education center is crucial towards eradicating the educational barrier of entry. We must have infographics, videos, walkthroughs, etc. to educate the industry in bite size pieces. This educational center must be user friendly as the user will be in a speculative phase, and must enjoy the educational center in order to move onto fully using the adChain Registry. 
