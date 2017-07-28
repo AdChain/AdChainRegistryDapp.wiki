@@ -1,4 +1,4 @@
-Main Steps
+Below are the general steps that a Publisher must go through in order to be admitted into the adChain Registry. 
 
 1. Acquiring adToken
 2. Staking adToken and Applying into the Registry
