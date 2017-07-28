@@ -32,3 +32,4 @@ After the voting reveal phase has concluded, and the general ADT community voted
 
 ## STEP 7 – Rejected from Registry
 If the general ADT community has voted to OPPOSE your application into the adChain Registry, then your status is changed to "Rejected" and listed on the adChain Registry. This status, though, in no way stops you from applying again, as many times as you would like. Therefore, if you feel like you have clean inventory and can show that, you should apply once again. 
+
