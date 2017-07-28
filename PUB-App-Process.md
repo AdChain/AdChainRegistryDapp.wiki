@@ -6,7 +6,7 @@ Main Steps
 4. Voting – Commit Status
 5. Voting – Reveal Status
 6. In Registry
-7. Rejected Out of Registry
+6.5 Rejected Out of Registry
 
 ## STEP 1 – Acquiring adToken and Ether
 After the adToken token launch on June 26th, 2017, a fixed supply of 1 billion adToken have been created to serve as a utility token in the adChain registry. Today, those tokens can be purchased on secondary-markets such as [Bittrex](https://bittrex.com/Market/Index?MarketName=ETH-ADT) and [EtherDelta](https://etherdelta.github.io/#ADT-ETH). On these sites, adToken can be purchased with either Ethereum or Bitcoin. Therefore, if you have a fiat currency and wish to purchase adToken, you must first exchange your fiat into either Ethereum or Bitcoin to finalize your adToken purchase. Make sure you have a bit of Ether left in your wallet, though, as you'll need Ether to pay for the [gas](https://www.cryptocompare.com/coins/guides/what-is-the-gas-in-ethereum/) (a transaction cost). 
@@ -28,3 +28,6 @@ In the case that a general ADT holder challenges your application into the adCha
 After the voting commit phase comes the voting reveal phase where those who have committed ADT are able to reveal their latest commit. If the ADT holder reveals the bid, then the ADT committed is added to displayed and aggregated with other commits that have been revealed to either SUPPORT or OPPOSE your application. Please note that an ADT holder can choose NOT to reveal their commit, which in turn will not count their vote. 
 
 ## STEP 6 – In Registry
+After the voting reveal phase has concluded, and the general ADT community voted in your favor of ≥ 50%, you status has upgraded to "In Registry" where you are listed in the adChain Registry for a definite amount of time. This status will attract premium ad-spend as Advertisers will be fully confident that their campaign money is not spent on fraudulent domains. Once your "In Registry" status expires, though, you will have to go through the application process once again. 
+
+## STEP 6.5 – Rejected
