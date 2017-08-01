@@ -1,5 +1,1 @@
-Welcome to the adchain-registry-webapp wiki!
-
-Contents include:
-- Application Process into the adChain Registry
-- Style Guidelines for MetaX's adChain Registry Web App
+### Welcome to the adchain-registry-webapp wiki! The column on the right houses all of the wiki pages for the adChain Registry WebApp. 
