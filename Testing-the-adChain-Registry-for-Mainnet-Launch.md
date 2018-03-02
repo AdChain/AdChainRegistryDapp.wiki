@@ -43,12 +43,10 @@ Below is a list of the user flows according to the functionalities written for T
 ### Revealing a Vote
 1. Choose which listing to reveal votes for (you must have previously committed)
 2. Enter the _CHALLENGE ID_, _VOTE OPTION_, and _SECRET PHRASE_, or upload your JSON commit file
-3. 
-4. 
-5. 
+3. Sign TX1 – submits vote reveal hash to the registry's PLCR contract
 
 ### Refreshing Listing Status
-
+_When a domain is about to be either admitted or rejected, their domain's status needs to be refreshed. This means that a token holder must sign a TX to update the listing's status_
 
 ### Removing In Registry Listing
 
