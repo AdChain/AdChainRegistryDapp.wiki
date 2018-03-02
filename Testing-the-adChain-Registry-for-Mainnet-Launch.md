@@ -1,6 +1,6 @@
 Below is a list of the user flows according to the functionalities written for TCRs:
 
-* [Applying a Listing](#applying-a-domain)
+* [Applying a Listing](#applying-a-listing)
 * [Challenging an Applicant](#challenging-an-applicant)
 * [Committing a Vote](#committing-a-vote)
 * [Revealing a Vote](#revealing-a-vote)
@@ -12,9 +12,9 @@ Below is a list of the user flows according to the functionalities written for T
 * [Request Voting Rights](#request-voting-rights)
 * [Withdraw Voting Rights](#withdraw-voting-rights)
 
-### Applying a Domain
+### Applying a Listing
 1. Enter _Domain Name_
-2. Enter total tokens to stake (must be at or above **minDeposit**)
+2. Enter total tokens to stake with application (must be at or above **minDeposit**)
 3. Sign TX1 – allow the registry contract transfer tokens from your wallet
 4. Sign TX2 – submits the domain in application
 
