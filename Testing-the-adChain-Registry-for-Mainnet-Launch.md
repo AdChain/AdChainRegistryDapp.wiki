@@ -1,6 +1,6 @@
 Below is a list of the user flows according to the functionalities written for TCRs:
 
-* [[Applying a Listing]]
+* [[Applying a Listing|Applying a Domain]]
 * Challenging an Applicant
 * Committing a Vote
 * Revealing a Vote
