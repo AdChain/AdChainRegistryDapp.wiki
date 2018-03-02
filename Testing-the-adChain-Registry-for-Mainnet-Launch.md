@@ -32,6 +32,13 @@ Below is a list of the user flows according to the functionalities written for T
 4. Sign TX2 – submits the tokens to challenge the application
 
 ### Committing a Vote
+1. Choose which listing to commit votes for
+2. Enter the number of votes to commit
+3. Choose your _VOTE OPTION_ as either _SUPPORT_ or _OPPOSE_
+4. Save the _CHALLENGE ID_ and _SECRET PHRASE (SALT)_, or simply download the commit JSON file
+5. Sign TX1 – 
+6. Sign TX2 – 
+7. Sign TX3 – 
 
 ### Revealing a Vote
 
