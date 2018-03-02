@@ -36,22 +36,34 @@ Below is a list of the user flows according to the functionalities written for T
 2. Enter the number of votes to commit
 3. Choose your _VOTE OPTION_ as either _SUPPORT_ or _OPPOSE_
 4. Save the _CHALLENGE ID_ and _SECRET PHRASE (SALT)_, or simply download the commit JSON file
-5. Sign TX1 – 
-6. Sign TX2 – 
-7. Sign TX3 – 
+5. Sign TX1 – allows the registry's PLCR contract to transfer tokens from your wallet
+6. Sign TX2 – requests voting rights from the registry's PLCR contract
+7. Sign TX3 – submits vote commit to the registry's PLCR contract
 
 ### Revealing a Vote
+1. Choose which listing to reveal votes for (you must have previously committed)
+2. Enter the _CHALLENGE ID_, _VOTE OPTION_, and _SECRET PHRASE_, or upload your JSON commit file
+3. 
+4. 
+5. 
 
 ### Refreshing Listing Status
 
+
 ### Removing In Registry Listing
+
 
 ### Withdrawing Tokens from In Registry Listing
 
+
 ### Depositing Tokens into In Registry Listing
+
 
 ### Pre-Approve Token Transfer
 
+
 ### Request Voting Rights
 
+
 ### Withdraw Voting Rights
+
