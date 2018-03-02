@@ -47,6 +47,9 @@ Below is a list of the user flows according to the functionalities written for T
 
 ### Refreshing Listing Status
 _When a domain is about to be either admitted or rejected, their domain's status needs to be refreshed. This means that a token holder must sign a TX to update the listing's status_
+1. Click on the _REFRESH STATUS_ button when a domain's application stage ends
+2. The domain will either be In Registry or Rejected
+3. Sign TX1 – updates the listing's status in the registry's contract
 
 ### Removing In Registry Listing
 
