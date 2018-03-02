@@ -1,7 +1,8 @@
 Below is a list of the user flows according to the functionalities written for TCRs:
 
 * [Applying a Listing](#applying-a-listing)
-* [Challenging an Applicant](#challenging-an-applicant)
+* [Challenging an Listing In Application](#challenging-a-listing-in-application)
+* [Challenging a Listing In Registry](#challenging-a-listing-in-registry)
 * [Committing a Vote](#committing-a-vote)
 * [Revealing a Vote](#revealing-a-vote)
 * [Refreshing Listing Status](#refreshing-listing-status)
@@ -15,10 +16,20 @@ Below is a list of the user flows according to the functionalities written for T
 ### Applying a Listing
 1. Enter _Domain Name_
 2. Enter total tokens to stake with application (must be at or above **minDeposit**)
-3. Sign TX1 – allow the registry contract transfer tokens from your wallet
-4. Sign TX2 – submits the domain in application
+3. Sign TX1 – allows the registry contract to transfer tokens from your wallet
+4. Sign TX2 – submits the tokens to apply the potential listing
 
-### Challenging an Applicant
+### Challenging a Listing In Application
+1. Choose which applicant to challenge and click _CHALLENGE_
+2. The challenge will be done with the current **minDeposit** value
+3. Sign TX1 – allows the registry contract to transfer tokens from your wallet
+4. Sign TX2 – submits the tokens to challenge the application
+
+### Challenging a Listing In Registry
+1. Choose which In Registry listing to challenge and click _CHALLENGE_
+2. The challenge will be done with the current **minDeposit** value
+3. Sign TX1 – allows the registry contract to transfer tokens from your wallet
+4. Sign TX2 – submits the tokens to challenge the application
 
 ### Committing a Vote
 
