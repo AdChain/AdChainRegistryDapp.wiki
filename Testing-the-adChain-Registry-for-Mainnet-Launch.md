@@ -52,7 +52,7 @@ _When a domain is about to be either admitted or rejected, their domain's status
 3. Sign TX1 – updates the listing's status in the registry's contract
 
 ### Removing In Registry Listing
-
+_When you applied a listing and have it admitted in the registry, you are able to withdraw the listing from the registry and have your tokens returned. Only the listing applicant's wallet address is allowed to withdraw the listing_
 
 ### Withdrawing Tokens from In Registry Listing
 
