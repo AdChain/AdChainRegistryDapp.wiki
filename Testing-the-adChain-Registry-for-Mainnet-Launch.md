@@ -8,7 +8,7 @@ Below is a list of the user flows according to the functionalities written for T
 * [Removing In Registry Listing](#removing-in-registry-listing)
 * [Withdrawing Tokens from In Registry Listing](#withdrawing-tokens-from-in-registry-listing)
 * [Depositing Tokens into In Registry Listing](#depositing-tokens-into-in-registry-listing)
-* [Pre-Approve Token Transfer](#pre-approve-token-transfer
+* [Pre-Approve Token Transfer](#pre-approve-token-transfer)
 * [Request Voting Rights](#request-voting-rights)
 * [Withdraw Voting Rights](#withdraw-voting-rights)
 
