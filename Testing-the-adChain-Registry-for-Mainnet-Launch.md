@@ -52,19 +52,27 @@ _When a domain is about to be either admitted or rejected, their domain's status
 3. Sign TX1 – updates the listing's status in the registry's contract
 
 ### Removing In Registry Listing
-_When you applied a listing and have it admitted in the registry, you are able to withdraw the listing from the registry and have your tokens returned. Only the listing applicant's wallet address is allowed to withdraw the listing_
+_When you applied a listing and have it admitted in the registry, you are able to withdraw the listing from the registry and have your tokens returned. Only the listing applicant's wallet address is allowed to withdraw the listing._
 
 ### Withdrawing Tokens from In Registry Listing
-
+_When minDeposit is decreased, you can safely withdraw tokens from your listing without being subject to touch and remove._ 
 
 ### Depositing Tokens into In Registry Listing
-
+_When minDeposit is increased, your listing will be subject to touch and remove. You'll need to deposit additional token into your In Registry listing in order to keep it safe._
 
 ### Pre-Approve Token Transfer
-
+_This minimizes the number of TXs you have to sign since you'll be pre-approving a token amount for application and challenging purposes._
+1. Enter the amount of tokens to pre-approve for application/challenging purposes
+2. Sign TX1 – allows the registry contract to transfer tokens from your wallet
+3. Sign TX2 – pre-approves the number of tokens and submits it to the registry contract
 
 ### Request Voting Rights
-
+_This minimizes the number of TXs you have to sign since you'll be pre-approving a token amount for voting purposes._
+1. Enter the amount of tokens to pre-approve for voting purposes
+2. Sign TX1 – allows the registry's PLCR contract to transfer tokens from your wallet
+3. Sign TX2 – requests voting rights from the registry's PLCR contract
 
 ### Withdraw Voting Rights
-
+_This allows you to withdraw the tokens you used to vote. In order to be withdrawn, the tokens must not be used in a poll_
+1. Enter the amount of tokens to withdraw from voting rights
+2. Sign TX1 – withdraws tokens from PLCR contract
