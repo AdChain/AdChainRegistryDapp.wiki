@@ -1,3 +1,5 @@
+Below are a list of all possible events that can happen amongst applicants, challengers, and voters both in registry listings and in governance interactions:
+
 W1 = Wallet 1 = Applicant Wallet
 
 W2 = Wallet 2 = Challenger Wallet
@@ -9,8 +11,6 @@ W4 = Wallet 4 = Oppose–Vote Wallet
 dispensationPct = 50%
 
 voteQuorum = 50%
-
-Below are a list of all possible events that can happen amongst applicants, challengers, and voters both in registry listings and in governance interactions:
 
 # Events within the registry
 ### Event 1
