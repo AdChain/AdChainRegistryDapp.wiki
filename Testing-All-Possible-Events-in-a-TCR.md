@@ -14,3 +14,8 @@ Below are a list of all possible events that can happen amongst applicants, chal
    - Withdraw token from `foo.com`'s stake
    - Withdraw `foo.com` from the registry and withdraw all tokens staked with `foo.com`
 
+### Event 2
+1. W1 applies `foo.com` into the registry
+2. W2 challenges `foo.com` from the registry
+3. In voting, nobody votes on `foo.com`, and tie goes to the challenger
+4. W2 wins 100% of the `minDeposit` used by W1 to apply `foo.com` 
