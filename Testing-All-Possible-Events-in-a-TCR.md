@@ -5,6 +5,7 @@ W4 = Wallet 4 = Oppose–Vote Wallet
 
 Below are a list of all possible events that can happen amongst applicants, challengers, and voters both in registry listings and in governance interactions:
 
+# Events within the registry
 ### Event 1
 1. W1 applies `foo.com` into the registry
 2. `foo.com` goes unchallenged and is admitted into the registry
