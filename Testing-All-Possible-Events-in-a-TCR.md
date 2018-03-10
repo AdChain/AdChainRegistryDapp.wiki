@@ -34,6 +34,10 @@ Below are a list of all possible events that can happen amongst applicants, chal
    - W1 wins 50% of W2's `minDeposit` used to challenge `foo.com`
    - W2 loses 100% of `minDeposit` tokens staked to challenge `foo.com`
    - W3 wins the remaining 50% of W2's `minDeposit` token & calls `withdrawVotingRights` to have the token used to vote returned to it
+4. W1 now has the ability to:
+   - Stake more token into the `foo.com`
+   - Withdraw token from `foo.com`'s stake
+   - Withdraw `foo.com` from the registry and withdraw all tokens staked with `foo.com`
 
 ### Event 4
 **Majority Wins**
@@ -43,11 +47,15 @@ Below are a list of all possible events that can happen amongst applicants, chal
 4. W4 commits 1 token vote to OPPOSE
 5. W3 reveals its 2 token votes to SUPPORT
 6. W4 reveals its 1 token vote to OPPOSE
-4. Once voting ends, `foo.com` is admitted into the registry
+7. Once voting ends, `foo.com` is admitted into the registry
    - W1 wins 50% of W2's `minDeposit` used to challenge `foo.com`
    - W2 loses 100% of `minDeposit` tokens staked to challenge `foo.com`
    - W3 wins the remaining 50% of W2's `minDeposit` token & calls `withdrawVotingRights` to have the 2 tokens used to vote returned to the wallet
    - W4 calls `withdrawVotingRights` to have the 1 token used to vote returned
+8. W1 now has the ability to:
+   - Stake more token into the `foo.com`
+   - Withdraw token from `foo.com`'s stake
+   - Withdraw `foo.com` from the registry and withdraw all tokens staked with `foo.com`
 
 ### Event 5
 **Unrevealed Votes**
@@ -57,11 +65,15 @@ Below are a list of all possible events that can happen amongst applicants, chal
 4. W4 commits 1 token vote to OPPOSE
 5. W3 reveals its 1 vote to SUPPORT
 6. W4 fails to reveal its 1 token vote to OPPOSE
-4. Once voting ends, `foo.com` is admitted into the registry
+7. Once voting ends, `foo.com` is admitted into the registry
    - W1 wins 50% of W2's `minDeposit` used to challenge `foo.com`
    - W2 loses 100% of `minDeposit` tokens staked to challenge `foo.com`
    - W3 wins the remaining 50% of W2's `minDeposit` token & calls `withdrawVotingRights` to have the 1 token used to vote returned to the wallet
    - W4 has to call `rescueTokens` to withdraw the committed 1 token vote
+8. W1 now has the ability to:
+   - Stake more token into the `foo.com`
+   - Withdraw token from `foo.com`'s stake
+   - Withdraw `foo.com` from the registry and withdraw all tokens staked with `foo.com`
 
 
 
