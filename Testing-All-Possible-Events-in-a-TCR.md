@@ -7,6 +7,7 @@ Below are a list of all possible events that can happen amongst applicants, chal
 
 # Events within the registry
 ### Event 1
+**Unchallenged Application**
 1. W1 applies `foo.com` into the registry
 2. `foo.com` goes unchallenged and is admitted into the registry
 3. W1 now has the ability to:
@@ -15,7 +16,10 @@ Below are a list of all possible events that can happen amongst applicants, chal
    - Withdraw `foo.com` from the registry and withdraw all tokens staked with `foo.com`
 
 ### Event 2
+**No Vote Challenge**
 1. W1 applies `foo.com` into the registry
 2. W2 challenges `foo.com` from the registry
 3. In voting, nobody votes on `foo.com`, and tie goes to the challenger
-4. W2 wins 100% of the `minDeposit` used by W1 to apply `foo.com` 
+4. W2 wins 100% of the `minDeposit` used by W1 to apply `foo.com`
+
+### Event 3
