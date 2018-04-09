@@ -64,7 +64,6 @@ _When minDeposit is increased, your listing will be subject to touch and remove.
 _This minimizes the number of TXs you have to sign since you'll be pre-approving a token amount for application and challenging purposes._
 1. Enter the amount of tokens to pre-approve for application/challenging purposes
 2. Sign TX1 – allows the registry contract to transfer tokens from your wallet
-3. Sign TX2 – pre-approves the number of tokens and submits it to the registry contract
 
 ### Request Voting Rights
 _This minimizes the number of TXs you have to sign since you'll be pre-approving a token amount for voting purposes._
