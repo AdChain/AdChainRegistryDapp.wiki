@@ -11,8 +11,5 @@ Below are the brand guidelines for the adChain Publisher Registry found on https
 - Red: #ce3434
 - Green: #10c903
 - Left-Column Gradient: `linear-gradient(180deg,#0e0e39,#20206b)`
-
-
-
-
+- Border Bottom Color: #f4f7fa
  
